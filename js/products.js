@@ -230,9 +230,9 @@ var PRODUCTS=[
     sale: 0,
     sizes: ["M", "L", "XL"],
     soldOut: [],
-    colors: ["#f4efe4"],
+    colors: ["#f4efe4","#141414"],
     badge: "New",
-    photos: ["images/products/retro-football-jersey.jpg"],
+    photos: ["images/products/retro-football-jersey.jpg","images/products/FB_IMG_1796219039402.jpg"],
     desc: "A retro-style long-sleeve football jersey in white with red and black stripes along the sleeves. Great for match days and everyday wear.",
     icon: "⚽",
     rating: 4.6
