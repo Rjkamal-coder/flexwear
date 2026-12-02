@@ -216,9 +216,9 @@ var PRODUCTS=[
     sale: 0,
     sizes: ["S", "M", "L", "XL"],
     soldOut: [],
-    colors: ["#141414"],
+    colors: ["#141414","#f4efe4"],
     badge: "New",
-    photos: ["images/products/graphic-tshirt-black.jpg"],
+    photos: ["images/products/graphic-tshirt-black.jpg","images/products/FB_IMG_1796219086330.jpg"],
     desc: "A black oversized t-shirt with a relaxed drop-shoulder fit and a simple chest print. Comfortable and easy to style.",
     icon: "👕",
     rating: 4.5
